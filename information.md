@@ -1,3 +1,6 @@
+Next time you clone your project, you can install the Python dependencies using one command:
+python -m pip install -r requirements.txt
+
 To make your website accessible to anyone on the internet, you need to deploy it on a public server. Here's a step-by-step guide to deploy your website so anyone can access it.
 
 ### Options for Hosting Your Website
