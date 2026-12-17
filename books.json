@@ -50,6 +50,11 @@
         "cover": "./pdfs/how-to-win-friends-and-influence-people.jpg"
     },
     {
+        "name": "HYMNS OF THE RGVEDA",
+        "file": "./pdfs/HYMNS OF THE RGVEDA.pdf",
+        "cover": "./pdfs/HYMNS OF THE RGVEDA.jpg"
+    },
+    {
         "name": "Ikigai_the_Japanese_secret_to_a_long_and_happy_life_PDFDrive_PDFConverted",
         "file": "./pdfs/Ikigai_the_Japanese_secret_to_a_long_and_happy_life_PDFDrive_PDFConverted.pdf",
         "cover": "./pdfs/Ikigai_the_Japanese_secret_to_a_long_and_happy_life_PDFDrive_PDFConverted.jpg"

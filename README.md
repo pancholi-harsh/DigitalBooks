@@ -54,6 +54,47 @@ deployment.
 | Git | Version control |
 | GitHub Pages | Static website hosting |
 
+## 3.1 System Dependencies
+
+DigitalBooks requires the following software for full
+development and PDF catalogue maintenance:
+
+| Dependency | Verification Command |
+|---|---|
+| Python 3 | python --version |
+| Git | git --version |
+| Poppler | pdftoppm -v |
+| Poppler PDF utilities | pdfinfo -v |
+
+Poppler is an external system dependency and is not
+installed through pip.
+
+### 3.2 Windows Setup
+
+    winget search poppler
+    winget install --id oschwartz10612.Poppler -e
+
+Restart the terminal after installation.
+
+Run the environment setup script:
+
+    .\setup.ps1
+
+Start the application:
+
+    .\start.ps1
+
+Open http://localhost:8000 in your browser.
+
+### 3.3 Environment Portability
+
+Do not hardcode machine-specific paths in source code.
+Install external dependencies and configure the system PATH.
+
+Python dependencies are managed through requirements.txt.
+The virtual environment is generated locally and is not
+committed to Git.
+
 ## 4. Project Structure
 
     DigitalBooks/
