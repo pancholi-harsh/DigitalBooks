@@ -1,8 +1,23 @@
 [
     {
+        "name": "A Commentary on the Sixth Edition UNIX Operating System John Lions 1977",
+        "file": "./pdfs/A Commentary on the Sixth Edition UNIX Operating System John Lions 1977.pdf",
+        "cover": "./pdfs/A Commentary on the Sixth Edition UNIX Operating System John Lions 1977.jpg"
+    },
+    {
+        "name": "Advanced Bash-Scripting Guide_ An in-depth exploration of -- Mendel Cooper",
+        "file": "./pdfs/Advanced Bash-Scripting Guide_ An in-depth exploration of -- Mendel Cooper.pdf",
+        "cover": "./pdfs/Advanced Bash-Scripting Guide_ An in-depth exploration of -- Mendel Cooper.jpg"
+    },
+    {
         "name": "All the light we cannot see",
         "file": "./pdfs/All the light we cannot see.pdf",
         "cover": "./pdfs/All the light we cannot see.jpg"
+    },
+    {
+        "name": "Antifragile Things that gain from disorder random house",
+        "file": "./pdfs/Antifragile Things that gain from disorder random house.pdf",
+        "cover": "./pdfs/Antifragile Things that gain from disorder random house.jpg"
     },
     {
         "name": "atomic habits",
@@ -28,6 +43,16 @@
         "name": "Chankaya",
         "file": "./pdfs/Chankaya.pdf",
         "cover": "./pdfs/Chankaya.jpg"
+    },
+    {
+        "name": "COMPUTER_SCIENCE_2025_27082026",
+        "file": "./pdfs/COMPUTER_SCIENCE_2025_27082026.pdf",
+        "cover": "./pdfs/COMPUTER_SCIENCE_2025_27082026.jpg"
+    },
+    {
+        "name": "Confessions of an economic hitman",
+        "file": "./pdfs/Confessions of an economic hitman.pdf",
+        "cover": "./pdfs/Confessions of an economic hitman.jpg"
     },
     {
         "name": "Everything is Fucked - Mark Manson",
@@ -60,6 +85,11 @@
         "cover": "./pdfs/Ikigai_the_Japanese_secret_to_a_long_and_happy_life_PDFDrive_PDFConverted.jpg"
     },
     {
+        "name": "Influence The Psychology of Persuasion",
+        "file": "./pdfs/Influence The Psychology of Persuasion.pdf",
+        "cover": "./pdfs/Influence The Psychology of Persuasion.jpg"
+    },
+    {
         "name": "KARMA YOGA -by-SWAMI VIVEKANANDA",
         "file": "./pdfs/KARMA YOGA -by-SWAMI VIVEKANANDA.pdf",
         "cover": "./pdfs/KARMA YOGA -by-SWAMI VIVEKANANDA.jpg"
@@ -90,6 +120,26 @@
         "cover": "./pdfs/Osho - the Book of secrets.jpg"
     },
     {
+        "name": "Poor Charlies Almanack The wit and wisdom of Charles T Munger",
+        "file": "./pdfs/Poor Charlies Almanack The wit and wisdom of Charles T Munger.pdf",
+        "cover": "./pdfs/Poor Charlies Almanack The wit and wisdom of Charles T Munger.jpg"
+    },
+    {
+        "name": "Practical Hypnotism",
+        "file": "./pdfs/Practical Hypnotism.pdf",
+        "cover": "./pdfs/Practical Hypnotism.jpg"
+    },
+    {
+        "name": "Practical Palmistry",
+        "file": "./pdfs/Practical Palmistry.pdf",
+        "cover": "./pdfs/Practical Palmistry.jpg"
+    },
+    {
+        "name": "Principles by ray Dalio",
+        "file": "./pdfs/Principles by ray Dalio.pdf",
+        "cover": "./pdfs/Principles by ray Dalio.jpg"
+    },
+    {
         "name": "RAJA YOGA -by-SWAMI VIVEKANANDA",
         "file": "./pdfs/RAJA YOGA -by-SWAMI VIVEKANANDA.pdf",
         "cover": "./pdfs/RAJA YOGA -by-SWAMI VIVEKANANDA.jpg"
@@ -105,9 +155,29 @@
         "cover": "./pdfs/Rich Dad Poor Dad ( PDFDrive )-482.jpg"
     },
     {
+        "name": "Sapiens A Brief History of Humankind",
+        "file": "./pdfs/Sapiens A Brief History of Humankind.pdf",
+        "cover": "./pdfs/Sapiens A Brief History of Humankind.jpg"
+    },
+    {
+        "name": "Technical problems and how to solve them",
+        "file": "./pdfs/Technical problems and how to solve them.pdf",
+        "cover": "./pdfs/Technical problems and how to solve them.jpg"
+    },
+    {
+        "name": "The 33 Strategies of War",
+        "file": "./pdfs/The 33 Strategies of War.pdf",
+        "cover": "./pdfs/The 33 Strategies of War.jpg"
+    },
+    {
         "name": "The 5 AM Club_ Own Your Morning. Elevate Your Life",
         "file": "./pdfs/The 5 AM Club_ Own Your Morning. Elevate Your Life.pdf",
         "cover": "./pdfs/The 5 AM Club_ Own Your Morning. Elevate Your Life.jpg"
+    },
+    {
+        "name": "The creature from jekyll Island a second look at the Federal Reserve",
+        "file": "./pdfs/The creature from jekyll Island a second look at the Federal Reserve.pdf",
+        "cover": "./pdfs/The creature from jekyll Island a second look at the Federal Reserve.jpg"
     },
     {
         "name": "The Intelligent Investor By Benjamin Graham",
@@ -125,6 +195,11 @@
         "cover": "./pdfs/The Richest Man In Babylon.jpg"
     },
     {
+        "name": "The Sovereign Individual",
+        "file": "./pdfs/The Sovereign Individual.pdf",
+        "cover": "./pdfs/The Sovereign Individual.jpg"
+    },
+    {
         "name": "the subtle art of not giving a fuck ( PDFDrive )",
         "file": "./pdfs/the subtle art of not giving a fuck ( PDFDrive ).pdf",
         "cover": "./pdfs/the subtle art of not giving a fuck ( PDFDrive ).jpg"
@@ -138,6 +213,11 @@
         "name": "The_White_Tiger",
         "file": "./pdfs/The_White_Tiger.pdf",
         "cover": "./pdfs/The_White_Tiger.jpg"
+    },
+    {
+        "name": "What I learned losing a million dollars",
+        "file": "./pdfs/What I learned losing a million dollars.pdf",
+        "cover": "./pdfs/What I learned losing a million dollars.jpg"
     },
     {
         "name": "Who_Will_Cry_When_You_Die_Life_Lessons_From_The_Monk_Who_Sold_His",
